@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+
+# Environment Variables
+.env
+
+# Hugging Face Cache
+.cache/
+
+# Model Files
+*.bin
+*.safetensors
+
+# Logs
+*.log
+
+# Debug Files
+debug_*.py
+
+# Test Files
+test_*.py
